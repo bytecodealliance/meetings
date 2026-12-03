@@ -9,8 +9,6 @@
 1. Announcements
    1. _Submit a PR to add your announcement here_
 1. Other agenda items
-   1. jeffcharles: Can official Wasmtime adopters get access to GHSAs ahead of release?
-      1. [FYI only, since I'm not able to attend] there's [an RFC](https://github.com/bytecodealliance/rfcs/pull/50) for this now
    3. Shipping component-model-implements (@alexcrichton)
    4. Shipping component-model-threading (@alexcrichton)
    1. _Submit a PR to add your item here_
