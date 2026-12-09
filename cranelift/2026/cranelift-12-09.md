@@ -17,5 +17,19 @@
 
 ### Attendees
 
+- theotherjimmy
+- bjorn3
+- cfallin
+- adamrk
+- uweigand
+- alexcrichton
+
 ### Notes
 
+- Updates
+  - bjorn3: no updates
+  - adamrk: no updates
+  - uweigand: no updates
+  - alexcrichton: no updates
+  - theotherjimmy: no updates
+  - cfallin: no updates
