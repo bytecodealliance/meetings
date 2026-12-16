@@ -17,5 +17,25 @@
 
 ### Attendees
 
+- theotherjimmy
+- vrtgs
+- adamrk
+- fitzgen
+- cfallin
+
 ### Notes
 
+- Updates
+  - adamrk: no updates
+  - theotherjimmy: just code reviews
+  - vrtgs:
+    - want to implement atomics better -- avoid `mfence` -- and also add
+      support for other consistency levels (not just SeqCst)
+      - split into several PRs: fix current lowering, add consistency
+        immediate, add new lowerings
+    - second pinned register?
+      - (fast JIT tier using fastalloc -- regalloc is terrible)
+      - probably better to do a good linear scan as a midpoint instead
+    - new lowerings for pairwise additions
+  - cfallin: no updates, just lots of review
+  - fitzgen: lots of review
