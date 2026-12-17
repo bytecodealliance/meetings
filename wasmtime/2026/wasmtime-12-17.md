@@ -30,6 +30,4 @@
 
 ## Last Old, Backlog Issue
 
-*This tells us where to begin the backlog triage next time.*
-
-TODO
+Next backlog issue is 1850
