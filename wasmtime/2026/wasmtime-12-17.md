@@ -18,11 +18,15 @@
 
 ## Attendees
 
-* TODO
+* Nick Fitzgerald
+* Chris Fallin
+* Adam Bratchi-Kaye
+* Joel Dice
+* Pat Hickey
 
 ## Notes
 
-* TODO
+* (No notes, all items deferred to next meeting)
 
 ## Last Old, Backlog Issue
 
